@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0035-search-insert-position) |
 | [0200-number-of-islands](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0347-top-k-frequent-elements) |
@@ -108,4 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0347-top-k-frequent-elements) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
