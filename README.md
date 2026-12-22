@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0002-add-two-numbers) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0116-populating-next-right-pointers-in-each-node) |
 ## Tree
 |  |
@@ -117,4 +118,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0011-container-with-most-water) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/anujmhargude/LeetCode-Submision/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
